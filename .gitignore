@@ -16,12 +16,5 @@ node_modules/
 # Competition data stays local
 data/
 
-# Local design work: impeccable decision mocks and review captures
-.impeccable/mocks/
-.impeccable/review/
-
-# Local handoff notes between chat sessions
-docs/session-summary.md
-
 # Placeholder env templates are committed
 !.env.example
