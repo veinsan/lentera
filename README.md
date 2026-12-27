@@ -23,7 +23,7 @@ At the week 4 cutoff, an institution may know which students a model flags as at
 
 Live demo: **https://lentera-khaki.vercel.app**
 
-![Lentera landing page](assets/landing.png)
+![Lentera landing page](assets/landing.jpg)
 
 Open the sign-in page and pick a demo role—no password is required:
 
