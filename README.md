@@ -23,13 +23,13 @@ At the week 4 cutoff, an institution may know which students a model flags as at
 
 Live demo: **https://lentera-khaki.vercel.app**
 
+![Lentera landing page](assets/landing.png)
+
 Open the sign-in page and pick a demo role—no password is required:
 
 - **Koordinator** (`/demo/koordinator`): sees all modules, cohort dashboard, and capacity planning.
 - **Konselor** (`/demo/konselor`): sees modules `M03` and `M06` only, enforced by Row Level Security.
 - **Admin** (`/demo/admin`): sees everything, including API monitoring and health.
-
-Static screenshots are not committed in this repository; the live demo showcases the full interface.
 
 ## Tech Stack and Rationale
 
